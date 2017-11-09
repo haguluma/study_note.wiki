@@ -1,0 +1,36 @@
+## .sshファイルの内容
+- .ssh
+    - id_rsa : 公開鍵
+    - id_rsa.pub : 秘密鍵
+    - known_hosts : 接続先サーバーのフィンガープリントを保存しておくファイル
+    - config : ssh設定ファイル
+    - authorized_keys (サーバー) : クライアントの公開鍵を保存しておくファイル
+## 公開鍵の登録手順
+1. ssh-keygenで鍵を作成
+2. ssh-copy-idでサーバーに公開鍵を設置  
+```# ssh-copy-id -i ~/.ssh/id_rsa.pub 192.168.1.5```
+
+## ssh設定ファイル
+これやっとくと```$ ssh 「HOSTで指定した名称」```で入れる
+
+| キーワード  | 値 |
+|:----------:|:------------:|
+| HOST | 任意の名称 |
+| HostName | 接続先アドレス |
+| User | 接続先ユーザー名 |
+| IdentityFile | 秘密鍵へのパス |
+| Port|使用するポート番号 |
+| TCPKeepAlive | 接続状態の継続(yes/no) |
+| IdentitiesOnly | IdentityFileファイルが必要か |
+| ServerAliveInterval | サーバーからデータが送られてこない時のタイムアウト時間 |
+#### ex (~/.ssh/config)
+```
+Host gehoA
+    HostName gehogeho.com
+    User gehogeho
+    IdentityFile ~/.ssh/test/gehogeho_a.key
+    Port 20022
+    TCPKeepAlive yes
+    IdentitiesOnly yes
+```
+
