@@ -22,7 +22,8 @@
 | Port|使用するポート番号 |
 | TCPKeepAlive | 接続状態の継続(yes/no) |
 | IdentitiesOnly | IdentityFileファイルが必要か |
-| ServerAliveInterval | サーバーからデータが送られてこない時のタイムアウト時間 |
+| ServerAliveInterval | 応答確認間隔時間 |
+| ServerAliveCountMax | 応答確認が< ServierAliveCountMax >回成立しなかった際タイムアウト |
 #### ex (~/.ssh/config)
 ```
 Host gehoA
@@ -33,4 +34,3 @@ Host gehoA
     TCPKeepAlive yes
     IdentitiesOnly yes
 ```
-
