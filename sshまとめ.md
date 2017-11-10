@@ -38,4 +38,7 @@ Host gehoA
 ## sshが一定時間でタイムアウトする・・・
 ServerAliveIntervalを設定すれば良い  
 ServerAliveCountMaxはデフォルトで3らしい  
-ちなみにサーバーの/etc/ssh/ssh_config内のClientAliveIntervalを設定するんでもおっけー
+ちなみにサーバーの/etc/ssh/sshd_config内のClientAliveIntervalを設定するんでもおっけー
+
+## sshd_configを覚えたい
+[参考](https://unskilled.site/sshd_configの設定項目の理解を目指す/)
