@@ -34,3 +34,8 @@ Host gehoA
     TCPKeepAlive yes
     IdentitiesOnly yes
 ```
+
+## sshが一定時間でタイムアウトする・・・
+ServerAliveIntervalを設定すれば良い  
+ServerAliveCountMaxはデフォルトで3らしい  
+ちなみにサーバーの/etc/ssh/ssh_config内のClientAliveIntervalを設定するんでもおっけー
