@@ -20,7 +20,7 @@
 | User | 接続先ユーザー名 |
 | IdentityFile | 秘密鍵へのパス |
 | Port|使用するポート番号 |
-| TCPKeepAlive | 接続状態の継続(yes/no) |
+| TCPKeepAlive | TCP keepaliveメッセージを送るか |
 | IdentitiesOnly | IdentityFileファイルが必要か |
 | ServerAliveInterval | 応答確認間隔時間 |
 | ServerAliveCountMax | 応答確認が< ServierAliveCountMax >回成立しなかった際タイムアウト |
