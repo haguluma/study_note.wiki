@@ -40,5 +40,13 @@ ServerAliveIntervalを設定すれば良い
 ServerAliveCountMaxはデフォルトで3らしい  
 ちなみにサーバーの/etc/ssh/sshd_config内のClientAliveIntervalを設定するんでもおっけー
 
+## ローカルネットワークへのトンネリング
+[参考サイト: SSHポートフォワード（トンネリング）を使って、遠隔地からLAN内のコンピュータにログインする](http://www.clear-code.com/blog/2014/9/12.html)
+```
+% ssh 中継サーバ -R 待受ポート:目的サーバ:目的ポート
+% ssh www.example.com -R 10022:192.168.1.10:22
+```
+これを目的サーバで叩いておけばよい  
+
 ## sshd_configを覚えたい
 [参考サイト: sshd_configの設定項目の理解を目指す](https://unskilled.site/sshd_configの設定項目の理解を目指す/)
